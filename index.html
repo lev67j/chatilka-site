@@ -2,22 +2,22 @@
 <html lang="ru">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#eeeae0" />
     <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://matrix.org https://ntfy.sh https://ep-royal-pine-bhmmshft.neonauth.c-10.eu-central-1.aws.neon.tech https://ep-royal-pine-bhmmshft.apirest.c-10.eu-central-1.aws.neon.tech; frame-src 'none'; object-src 'none'; base-uri 'self';"
+    />
     <title>Анальная трещина онлайн</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icon192.png" />
-    <script type="module" crossorigin src="/assets/index-6elSMFEr.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-ChGrHiZs.css">
+    <script type="module" crossorigin src="/assets/index-6-lMGl0M.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CL6XV_mq.css">
   </head>
   <body>
     <header>
-      <a href="#feed" class="brand"
-        ><b>ϟ</b> анальная-трещина<span>.online</span></a
+      <a href="#feed" class="brand"><b>ϟ</b> анальная-трещина<span>.online</span></a
       ><button id="install">Установить ↗</button>
     </header>
     <main>
@@ -33,12 +33,7 @@
           <img id="preview" hidden alt="Прикреплённое фото" />
           <div class="actions">
             <label class="attach" for="attachment">＋ Фото</label>
-            <input
-              id="attachment"
-              type="file"
-              accept="image/*"
-              class="visually-hidden"
-            />
+            <input id="attachment" type="file" accept="image/*" class="visually-hidden" />
             <button type="button" id="remove-photo" hidden>Убрать фото</button>
             <button class="accent" type="submit">Опубликовать</button>
           </div>
@@ -54,8 +49,8 @@
           <div id="guest">
             <h2>Личные сообщения</h2>
             <p>
-              Выбери Google на странице входа Matrix. Для первого диалога
-              понадобится Matrix ID друга.
+              Выбери Google на странице входа Matrix. Для первого диалога понадобится Matrix ID
+              друга.
             </p>
             <button id="login" class="accent">Войти через Google ↗</button>
           </div>
@@ -65,11 +60,7 @@
             <button id="logout">Выйти</button>
             <form id="newroom">
               <label for="peer">Новый диалог</label
-              ><input
-                id="peer"
-                required
-                placeholder="@друг:matrix.org"
-              /><button>Открыть</button>
+              ><input id="peer" required placeholder="@друг:matrix.org" /><button>Открыть</button>
             </form>
             <div id="rooms"></div>
             <div id="conversation" hidden>
@@ -77,12 +68,9 @@
               <div id="history"></div>
               <form id="compose">
                 <label for="draft">Сообщение</label
-                ><input
-                  id="draft"
-                  required
-                  maxlength="4000"
-                  autocomplete="off"
-                /><button>Отправить</button>
+                ><input id="draft" required maxlength="4000" autocomplete="off" /><button>
+                  Отправить
+                </button>
               </form>
             </div>
           </div>
@@ -101,36 +89,42 @@
         </aside>
         <div class="kennel">
           <div class="kennel-head">
-            <h1>Пёсий двор<span>1000</span></h1>
-            <div class="ways"><small>ПУТЕЙ</small><strong id="ways"></strong></div>
+            <h1>The Dog House<span>Megaways 1000</span></h1>
+            <div class="ways"><small>MEGAWAYS</small><strong id="ways"></strong></div>
+          </div>
+          <div id="free-counter" hidden>
+            <b id="free-mode"></b><span>Осталось фриспинов <strong id="free-left"></strong></span>
           </div>
           <div class="kennel-stage">
             <div id="dog-reels" aria-label="Шесть барабанов"></div>
             <div id="celebration" hidden><strong></strong><span></span></div>
             <div id="bonus-choice" hidden>
-              <h2>Бесплатные вращения</h2>
+              <h2>Free Spins</h2>
               <p id="bonus-count"></p>
-              <button data-mode="sticky">Липкие будки</button
-              ><button data-mode="random">Дождь из Wild</button>
+              <button data-mode="sticky">Sticky Wilds</button
+              ><button data-mode="random">Random Wilds</button>
             </div>
             <div class="shower" aria-hidden="true"></div>
           </div>
           <div class="dog-controls">
-            <div><small>Баланс 🍑</small><strong id="balance"></strong></div>
-            <button id="spin">Крутить · 10 🍑</button>
+            <div class="credit"><small>Баланс 🍑</small><strong id="balance"></strong></div>
+            <div><small>Ставка 🍑</small><strong>10</strong></div>
+            <div><small>Выигрыш 🍑</small><strong id="win-amount">0</strong></div>
+            <button id="spin">Spin ↻</button>
           </div>
           <p role="status" id="spin-result"></p>
         </div>
         <details class="dog-rules">
           <summary>Правила и выплаты</summary>
           <p>
-            Одинаковые символы на трёх и более соседних барабанах слева дают выигрыш. Важен каждый
-            путь. Будки заменяют обычные символы, а их множители перемножаются внутри пути. Максимум
-            за спин — 25 000 ставок.
+            Собери один символ на трёх или более соседних барабанах, начиная с левого. Каждая
+            комбинация оплачивается отдельно. Wild заменяет обычный символ. Множители Wild в одной
+            комбинации перемножаются. Максимум за спин — 25 000 ставок.
           </p>
           <p>
-            3, 4, 5 или 6 лап дают 7, 10, 15 или 20 вращений. Липкие будки остаются на месте до
-            конца серии. В режиме дождя каждый раз появляется до шести дополнительных будок.
+            Три и более символа Bonus Paw открывают Free Spins. За 3, 4, 5 или 6 лап дают 7, 10, 15
+            или 20 фриспинов. В Sticky Wilds символы Wild сохраняются до конца серии. В Random Wilds
+            каждый фриспин может добавить до шести Wild.
           </p>
           <table>
             <thead>
@@ -148,14 +142,13 @@
       </section>
     </main>
     <nav>
-      <a href="#feed">⌂　Главная</a><a href="#chat">◌　Чатилка</a
-      ><a href="#casino">★　Казино</a>
+      <a href="#feed">⌂　Главная</a><a href="#chat">◌　Чатилка</a><a href="#casino">★　Казино</a>
     </nav>
     <dialog id="help">
       <h2>На главный экран</h2>
       <p>
-        На iPhone открой сайт в Safari, нажми «Поделиться» → «На экран Домой». В
-        Chrome или Edge выбери установку приложения в меню браузера.
+        На iPhone открой сайт в Safari, нажми «Поделиться» → «На экран Домой». В Chrome или Edge
+        выбери установку приложения в меню браузера.
       </p>
       <button onclick="this.closest('dialog').close()">Понятно</button>
     </dialog>

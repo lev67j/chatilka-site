@@ -2,18 +2,59 @@
   "id": "/",
   "name": "Анальная трещина онлайн",
   "short_name": "Анальная трещина",
+  "description": "Лента и личные зашифрованные диалоги через Matrix. Казино с фантиками 🍑",
   "lang": "ru",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#eeeae0",
   "theme_color": "#eeeae0",
+  "categories": ["social", "entertainment"],
   "icons": [
-    { "src": "/icon192.png", "sizes": "192x192", "type": "image/png" },
+    {
+      "src": "/icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
     {
       "src": "/icon512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "label": "Лента публикаций",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Лента",
+      "short_name": "Лента",
+      "url": "#feed",
+      "description": "Открыть ленту публикаций",
+      "icons": [
+        {
+          "src": "/icon192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Чатилка",
+      "short_name": "Чатилка",
+      "url": "#chat",
+      "description": "Открыть зашифрованные личные сообщения",
+      "icons": [
+        {
+          "src": "/icon192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
