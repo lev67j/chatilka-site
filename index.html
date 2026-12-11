@@ -11,8 +11,8 @@
     <title>Анальная трещина онлайн</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icon192.png" />
-    <script type="module" crossorigin src="/assets/index-CLtmi3uJ.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B6yXj15H.css">
+    <script type="module" crossorigin src="/assets/index-6elSMFEr.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-ChGrHiZs.css">
   </head>
   <body>
     <header>
@@ -90,53 +90,61 @@
         </div>
       </section>
       <section id="casino" hidden aria-label="Казино">
-        <div class="arcade">
-          <header class="arcade-head">
-            <h1>Казино</h1>
-            <span class="wallet"
-              ><i class="coin" aria-hidden="true">🍑</i
-              ><span
-                ><small>Попки</small><strong id="balance">100</strong></span
-              ></span
-            >
-          </header>
-          <div class="machine">
-            <div class="marquee">
-              <span aria-hidden="true">★</span> ПОПКА 777
-              <span aria-hidden="true">★</span>
-            </div>
-            <div class="slots" aria-label="Барабаны">
-              <div class="reel">
-                <div class="strip"><b>🍋</b><b>🍑</b><b>🔔</b></div>
-              </div>
-              <div class="reel">
-                <div class="strip"><b>💎</b><b>🍒</b><b>🍋</b></div>
-              </div>
-              <div class="reel">
-                <div class="strip"><b>🍒</b><b>🍋</b><b>🍑</b></div>
-              </div>
-            </div>
-            <p id="spin-result" role="status">
-              Играют три горизонтали · выигрыши складываются
-            </p>
-            <button id="spin" type="button">Крутить · 10 🍑</button>
+        <aside id="casino-notice" hidden>
+          <button id="dismiss-notice" aria-label="Закрыть уведомление">×</button
+          ><strong>Это игровое казино</strong>
+          <p>
+            Только для развлечения. Играем на фантики 🍑, без реальных денег. Казино не запрашивает
+            личные данные. Баланс и бонусы хранятся в этом браузере. Регистрация в Чатилке проходит
+            через Matrix.
+          </p>
+        </aside>
+        <div class="kennel">
+          <div class="kennel-head">
+            <h1>Пёсий двор<span>1000</span></h1>
+            <div class="ways"><small>ПУТЕЙ</small><strong id="ways"></strong></div>
           </div>
-          <dl class="prizes">
-            <div>
-              <dt>Любая пара</dt>
-              <dd>15 🍑</dd>
+          <div class="kennel-stage">
+            <div id="dog-reels" aria-label="Шесть барабанов"></div>
+            <div id="celebration" hidden><strong></strong><span></span></div>
+            <div id="bonus-choice" hidden>
+              <h2>Бесплатные вращения</h2>
+              <p id="bonus-count"></p>
+              <button data-mode="sticky">Липкие будки</button
+              ><button data-mode="random">Дождь из Wild</button>
             </div>
-            <div>
-              <dt>Три в ряд</dt>
-              <dd>60 🍑</dd>
-            </div>
-            <div>
-              <dt>🍑 🍑 🍑</dt>
-              <dd>150 🍑</dd>
-            </div>
-          </dl>
-          <div class="shower" aria-hidden="true"></div>
+            <div class="shower" aria-hidden="true"></div>
+          </div>
+          <div class="dog-controls">
+            <div><small>Баланс 🍑</small><strong id="balance"></strong></div>
+            <button id="spin">Крутить · 10 🍑</button>
+          </div>
+          <p role="status" id="spin-result"></p>
         </div>
+        <details class="dog-rules">
+          <summary>Правила и выплаты</summary>
+          <p>
+            Одинаковые символы на трёх и более соседних барабанах слева дают выигрыш. Важен каждый
+            путь. Будки заменяют обычные символы, а их множители перемножаются внутри пути. Максимум
+            за спин — 25 000 ставок.
+          </p>
+          <p>
+            3, 4, 5 или 6 лап дают 7, 10, 15 или 20 вращений. Липкие будки остаются на месте до
+            конца серии. В режиме дождя каждый раз появляется до шести дополнительных будок.
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Символ</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+              </tr>
+            </thead>
+            <tbody id="paytable"></tbody>
+          </table>
+        </details>
       </section>
     </main>
     <nav>
