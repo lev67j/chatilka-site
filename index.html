@@ -8,32 +8,45 @@
     />
     <meta name="theme-color" content="#eeeae0" />
     <meta name="referrer" content="no-referrer" />
-    <title>Трещина онлайн</title>
+    <title>Анальная трещина онлайн</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icon192.png" />
-    <script type="module" crossorigin src="/assets/index-B5ODBROO.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-JfsrQciX.css">
+    <script type="module" crossorigin src="/assets/index-cB-_wDfg.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-d414tM9T.css">
   </head>
   <body>
     <header>
-      <a href="#feed" class="brand"><b>ϟ</b> трещина<span>.online</span></a
+      <a href="#feed" class="brand"
+        ><b>ϟ</b> анальная-трещина<span>.online</span></a
       ><button id="install">Установить ↗</button>
     </header>
     <main>
       <section id="feed">
-        <h1>Лента<span>.</span></h1>
-        <article>
-          <div class="meta">
-            <strong>трещина.online</strong><span>11 дек 2026</span>
+        <form id="post-form" class="card">
+          <label for="post-text">Новая публикация</label>
+          <textarea
+            id="post-text"
+            rows="2"
+            maxlength="4000"
+            placeholder="Что происходит?"
+          ></textarea>
+          <img id="preview" hidden alt="Прикреплённое фото" />
+          <div class="actions">
+            <label class="attach" for="attachment">＋ Фото</label>
+            <input
+              id="attachment"
+              type="file"
+              accept="image/*"
+              class="visually-hidden"
+            />
+            <button type="button" id="remove-photo" hidden>Убрать фото</button>
+            <button class="accent" type="submit">Опубликовать</button>
           </div>
-          <img
-            class="photo"
-            src="/feed.jpg"
-            width="960"
-            height="1280"
-            alt="Парень с фильтром собачьих ушей в классе"
-          />
-        </article>
+          <small id="my-profile"></small>
+        </form>
+        <output id="feed-status" role="status"></output>
+        <div id="posts"></div>
+        <button id="more" hidden>Показать ещё</button>
       </section>
       <section id="chat" hidden>
         <h1>Чатилка<span>.</span></h1>
@@ -77,7 +90,7 @@
         </div>
       </section>
     </main>
-    <nav><a href="#feed">▤　Лента</a><a href="#chat">◌　Чатилка</a></nav>
+    <nav><a href="#feed">⌂　Главная</a><a href="#chat">◌　Чатилка</a></nav>
     <dialog id="help">
       <h2>На главный экран</h2>
       <p>
