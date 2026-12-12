@@ -12,8 +12,8 @@
     <title>Анальная трещина онлайн</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icon192.png" />
-    <script type="module" crossorigin src="/assets/index-DYYgi_TW.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DK49Bq-y.css">
+    <script type="module" crossorigin src="/assets/index-D5ANUI_f.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CcBRjlfQ.css">
   </head>
   <body>
     <header>
@@ -90,6 +90,7 @@
             через Matrix.
           </p>
         </aside>
+        <a class="velvet-entry" href="#bordel">♥ Бордель <span>↗</span></a>
         <div class="kennel">
           <div class="kennel-decor"></div>
           <div class="kennel-head">
@@ -134,7 +135,7 @@
           <dialog id="deposit-dialog">
             <form id="deposit-form">
               <h2>Закинуть себе</h2>
-              <label for="deposit-amount">Сумма в попках 🍑</label
+              <label for="deposit-amount">От 1 до 10 000 🍑</label
               ><input
                 id="deposit-amount"
                 inputmode="numeric"
@@ -171,9 +172,66 @@
           </table>
         </details>
       </section>
+      <section id="bordel" hidden aria-label="Бордель">
+        <div class="velvet-stage">
+          <div class="velvet-rain" aria-hidden="true"></div>
+          <div class="velvet-marquee">
+            <span aria-hidden="true">♠　♦　♥　♣</span>
+            <h1>Бордель</h1>
+          </div>
+          <output id="velvet-balance" aria-label="Игровой баланс"></output>
+        </div>
+        <div class="velvet-controls" aria-label="Режим">
+          <button data-room="catalog">Витрина</button
+          ><button data-room="blind">Вслепую · 350 🍑</button
+          ><button data-room="owned">Мои карты</button>
+        </div>
+        <div id="velvet-cards"></div>
+        <p id="velvet-empty" hidden>Коллекция пока пуста.</p>
+        <dialog id="velvet-dialog">
+          <button id="velvet-close" aria-label="Закрыть">×</button>
+          <div id="velvet-preview"></div>
+          <button id="velvet-flip">Рубашка</button><output id="velvet-msg" role="status"></output
+          ><button id="velvet-buy"></button>
+          <details id="price-editor">
+            <summary>Управление ценой</summary>
+            <form id="owner-code-form">
+              <input
+                id="owner-email"
+                type="email"
+                placeholder="Email владельца"
+                autocomplete="email"
+                required
+              /><button>Получить код</button>
+            </form>
+            <form id="owner-login-form" hidden>
+              <input
+                id="owner-code"
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                placeholder="Код из письма"
+                required
+              /><button>Войти</button>
+            </form>
+            <form id="owner-price-form" hidden>
+              <input
+                type="number"
+                id="owner-price"
+                min="1"
+                max="1000000000"
+                required
+                aria-label="Новая цена"
+              /><button>Сохранить для всех</button>
+            </form>
+            <output id="owner-status"></output>
+          </details>
+          <a id="velvet-source" target="_blank" rel="noopener">Профиль ↗</a>
+        </dialog>
+      </section>
     </main>
     <nav>
-      <a href="#feed">⌂　Главная</a><a href="#chat">◌　Чатилка</a><a href="#casino">★　Казино</a>
+      <a href="#feed">⌂　Главная</a><a href="#chat">◌　Чатилка</a><a href="#casino">★　Казино</a
+      ><a href="#bordel">♥　Бордель</a>
     </nav>
     <dialog id="help">
       <h2>На главный экран</h2>
