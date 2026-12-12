@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#eeeae0" />
+    <meta name="theme-color" content="#190c29" />
     <meta name="referrer" content="no-referrer" />
     <meta
       http-equiv="Content-Security-Policy"
@@ -12,8 +12,8 @@
     <title>Анальная трещина онлайн</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icon192.png" />
-    <script type="module" crossorigin src="/assets/index-BdH5AHsR.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BMEyOb9w.css">
+    <script type="module" crossorigin src="/assets/index-DYYgi_TW.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DK49Bq-y.css">
   </head>
   <body>
     <header>
@@ -78,6 +78,9 @@
         </div>
       </section>
       <section id="casino" hidden aria-label="Казино">
+        <div class="casino-neon-bg"></div>
+        <div class="casino-floaters" id="casino-floaters"></div>
+        <div class="casino-confetti" id="casino-confetti"></div>
         <aside id="casino-notice" hidden>
           <button id="dismiss-notice" aria-label="Закрыть уведомление">×</button
           ><strong>Это игровое казино</strong>
@@ -88,6 +91,7 @@
           </p>
         </aside>
         <div class="kennel">
+          <div class="kennel-decor"></div>
           <div class="kennel-head">
             <h1>The Dog House<span>Megaways 1000</span></h1>
             <div class="ways"><small>MEGAWAYS</small><strong id="ways"></strong></div>
@@ -97,6 +101,7 @@
           </div>
           <div class="kennel-stage">
             <div id="dog-reels" aria-label="Шесть барабанов"></div>
+            <canvas id="win-sparks" aria-hidden="true"></canvas>
             <div id="celebration" hidden><strong></strong><span></span></div>
             <div id="bonus-choice" hidden>
               <h2>Free Spins</h2>
@@ -109,12 +114,36 @@
             <div class="credit"><small>Баланс 🍑</small><strong id="balance"></strong></div>
             <div class="wager">
               <label for="bet-size">Ставка 🍑</label
-              ><select id="bet-size"></select>
+              ><input
+                id="bet-size"
+                type="number"
+                inputmode="numeric"
+                min="1"
+                step="1"
+                autocomplete="off"
+                aria-label="Ставка в попках"
+              />
             </div>
             <div><small>Выигрыш 🍑</small><strong id="win-amount">0</strong></div>
             <button id="spin">Spin ↻</button>
           </div>
           <p role="status" id="spin-result"></p>
+          <div class="cashier">
+            <button id="deposit-open">Закинуть себе</button><small id="deposit-hint"></small>
+          </div>
+          <dialog id="deposit-dialog">
+            <form id="deposit-form">
+              <h2>Закинуть себе</h2>
+              <label for="deposit-amount">Сумма в попках 🍑</label
+              ><input
+                id="deposit-amount"
+                inputmode="numeric"
+                autocomplete="off"
+                value="100"
+              /><output id="deposit-error"></output><button type="submit">Зачислить</button
+              ><button type="button" id="deposit-close">Отмена</button>
+            </form>
+          </dialog>
         </div>
         <details class="dog-rules">
           <summary>Правила и выплаты</summary>

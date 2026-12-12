@@ -1,4 +1,4 @@
-const CACHE_NAME = 'chatilka-v2';
+const CACHE_NAME = 'chatilka-v3';
 const ASSETS = [
   '/',
   '/index.html',

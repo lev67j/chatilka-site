@@ -6,8 +6,8 @@
   "lang": "ru",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#eeeae0",
-  "theme_color": "#eeeae0",
+  "background_color": "#190c29",
+  "theme_color": "#190c29",
   "categories": ["social", "entertainment"],
   "icons": [
     {
